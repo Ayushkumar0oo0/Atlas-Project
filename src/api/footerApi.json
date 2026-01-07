@@ -1,0 +1,17 @@
+[
+  {
+    "icon": "MdPlace",
+    "title": "Find us",
+    "details": "Ranchi, Jharkhand "
+  },
+  {
+    "icon": "IoCallSharp",
+    "title": "Contact us",
+    "details": "https://www.linkedin.com/in/ayushkumar91232/"
+  },
+  {
+    "icon": "TbMailPlus",
+    "title": "Mail us",
+    "details": "ayush9123288616@gmail.com"
+  }
+]

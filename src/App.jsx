@@ -1,0 +1,46 @@
+import { createBrowserRouter, RouterProvider } from "react-router-dom";
+import "./App.css";
+
+import AppLayout from "./components/Layout/AppLayout";
+import Home from "./pages/Home";
+import About from "./pages/About";
+import Country from "./pages/Country";
+import CountryDetail from "./components/Layout/CountryDetail";
+import Contact from "./pages/Contact";
+import ErrorPage from "./pages/ErrorPage";
+
+const router = createBrowserRouter([
+  {
+    path: "/",
+    element: <AppLayout />,
+    errorElement:<ErrorPage/>,
+    children: [
+      {
+        index: true,
+        element: <Home />,
+      },
+      {
+        path: "about",
+        element: <About />,
+      },
+      {
+        path: "country",
+        element: <Country />,
+      },
+      {
+        path: "country/:id",
+        element: <CountryDetail />,
+      },
+      {
+        path: "contact",
+        element: <Contact />,
+      },
+    ],
+  },
+]);
+
+function App() {
+  return <RouterProvider router={router} />;
+}
+
+export default App;
